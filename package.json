@@ -1,0 +1,33 @@
+{
+  "name": "@cadentia/agent-skills",
+  "version": "1.0.0",
+  "description": "Agent skills for common development tasks — install with npx skills add nguyenminh/agent-skills",
+  "type": "module",
+  "scripts": {
+    "validate": "tsx scripts/validate.ts",
+    "lint": "tsx scripts/lint.ts",
+    "publish:check": "tsx scripts/publish.ts",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "claude-code",
+    "ai",
+    "python",
+    "postgres",
+    "docker",
+    "nextjs",
+    "finance"
+  ],
+  "author": "Minh Nguyen <minh.nguyen@cadentia.ai>",
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
